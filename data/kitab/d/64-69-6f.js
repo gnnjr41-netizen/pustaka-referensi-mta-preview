@@ -1,0 +1,1 @@
+PRMK.d("dio",{"diobati":[30,212,1],"diobatinya":[2,212,2],"diobralkan":[1,212,3],"dioksida":[1,212,4],"diolah":[7,212,5],"diolesi":[19,212,6],"dioleskan":[7,212,7],"dioleskanya":[2,212,8],"diolok":[4,212,9],"diombang":[6,212,10],"dioplos":[6,212,11],"dioploskan":[2,212,12],"dioptimalkan":[1,212,13],"dioptimiskan":[4,212,14],"diotolong":[2,212,15]});

@@ -1,0 +1,1 @@
+PRMK.d("diy",{"diya":[17,220,0],"diyah":[18,220,1],"diyahnya":[1,220,2],"diyahtnya":[2,220,3],"diyakini":[41,220,4],"diyakininya":[7,220,5],"diyakinkan":[1,220,6],"diyangan":[1,220,7],"diyar":[5,220,8],"diyari":[3,220,9],"diyat":[969,220,10],"diyatmu":[1,220,11],"diyatnya":[167,220,12],"diyatu":[1,220,13],"diyaul":[3,220,14],"diybaj":[2,220,15]});
