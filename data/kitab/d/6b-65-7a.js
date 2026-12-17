@@ -1,0 +1,1 @@
+PRMK.d("kez",{"kezahiran":[1,360,42],"kezaliman":[98,360,43],"kezalimanmu":[2,360,44],"kezalimanya":[21,360,45],"kezhaliman":[205,360,46],"kezhalimanya":[10,360,47],"kezhalimin":[2,360,48],"kezhjaliman":[1,360,49],"kezholiman":[4,360,50],"kezholimanya":[2,360,51],"kezjhaliman":[2,360,52],"kezuhudan":[1,360,53],"kezuhudanya":[2,360,54]});

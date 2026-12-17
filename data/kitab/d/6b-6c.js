@@ -1,0 +1,1 @@
+PRMK.d("kl",{"klaim":[10,366,42],"klaimnya":[1,366,43],"klalifah":[1,366,44],"klarifikasi":[7,366,45],"klasifikasi":[1,366,46],"klem":[1,366,47],"klenik":[1,366,48],"klepada":[2,366,49],"kliabab":[1,366,50],"klimaks":[1,366,51],"klise":[10,366,52],"kliusus":[1,366,53],"kloset":[1,366,54],"kloster":[1,366,55],"klsah":[1,366,56],"kltab":[1,366,57],"klub":[2,366,58]});

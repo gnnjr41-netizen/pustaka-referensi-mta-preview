@@ -1,0 +1,1 @@
+PRMK.d("mep",{"mepada":[1,476,13],"meperbaiki":[1,476,14],"meperdulikanya":[2,476,15],"meperkirakanya":[1,476,16],"meperkokoh":[1,476,17],"meperlihatkan":[1,476,18],"meperlipat":[1,476,19],"mepunyai":[1,476,20]});

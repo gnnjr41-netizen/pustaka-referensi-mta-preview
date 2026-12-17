@@ -1,0 +1,1 @@
+PRMK.d("fe",{"fe":[2,233,2],"featured":[297,233,3],"fedback":[1,233,4],"felaki":[1,233,5],"fempat":[1,233,6],"fenel":[2,233,7],"fenomena":[5,233,8],"fentilasi":[2,233,9],"fermentasi":[18,233,10],"fersi":[2,233,11]});

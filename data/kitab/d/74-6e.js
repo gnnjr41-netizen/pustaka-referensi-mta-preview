@@ -1,0 +1,1 @@
+PRMK.d("tn",{"tnaka":[1,700,97],"tnau":[1,700,98],"tnenemui":[1,700,99],"tnenjadi":[1,700,100],"tnenyangkut":[1,700,101],"tnenyimpan":[1,700,102],"tnereka":[2,700,103],"tneuhat":[1,700,104],"tngna":[1,700,105],"tngulah":[1,700,106],"tnim":[1,700,107],"tnpa":[2,700,108]});

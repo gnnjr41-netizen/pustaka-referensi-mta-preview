@@ -1,0 +1,1 @@
+PRMK.d("sw",{"sw":[3,661,72],"swat":[1,661,73],"swi":[1,661,74],"swt":[2715,661,75],"swtberfirman":[1,662,0],"swtdalam":[2,662,1],"swtdan":[1,662,2],"swtmelarang":[1,662,3],"swtmeletakan":[1,662,4],"swtmemberitahukan":[1,662,5],"swtmemerintahkan":[1,662,6],"swtmenyebutkan":[1,662,7],"swtyang":[1,662,8]});

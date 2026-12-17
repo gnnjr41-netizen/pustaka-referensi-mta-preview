@@ -1,0 +1,1 @@
+PRMK.d("pew",{"pewalian":[2,546,74],"pewangi":[3,546,75],"pewaris":[80,546,76],"pewarisan":[21,546,77],"pewarisanya":[2,546,78],"pewarisku":[1,546,79],"pewarismu":[14,546,80],"pewarisnya":[40,546,81],"pewarna":[34,546,82],"pewarnan":[3,546,83],"pewarta":[1,546,84]});

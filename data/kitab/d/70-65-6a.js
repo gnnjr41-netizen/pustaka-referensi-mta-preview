@@ -1,0 +1,1 @@
+PRMK.d("pej",{"pejabat":[58,526,89],"pejabatku":[1,526,90],"pejagal":[1,526,91],"pejagalan":[1,526,92],"pejalan":[38,526,93],"pejalaran":[1,526,94],"pejamkan":[2,526,95],"pejamkanlah":[3,526,96],"pejantan":[73,526,97],"pejantanya":[9,526,98],"pejelasan":[1,526,99],"pejlan":[1,526,100],"pejuang":[78,526,101]});

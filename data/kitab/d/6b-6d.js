@@ -1,0 +1,1 @@
+PRMK.d("km",{"km":[6,366,59],"kmai":[11,366,60],"kmbalikanlah":[1,366,61],"kmenyertai":[1,366,62],"kmeudian":[1,366,63],"kmi":[2,366,64]});

@@ -1,0 +1,1 @@
+PRMK.d("mc",{"mcmperhatikan":[1,407,163],"mcmpersilahkan":[2,407,164],"mcn":[1,407,165],"mcnengadahkan":[1,407,166],"mcngcualikan":[1,407,167],"mcnghalang":[1,407,168],"mcnyekutui":[1,407,169],"mcreka":[1,407,170]});

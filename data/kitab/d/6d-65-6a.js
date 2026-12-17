@@ -1,0 +1,1 @@
+PRMK.d("mej",{"meja":[41,408,111],"mejawab":[11,408,112],"mejelis":[2,408,113],"mejilatnya":[1,408,114],"mejinakanya":[1,408,115],"mejumpai":[1,408,116],"mejuntai":[3,408,117]});

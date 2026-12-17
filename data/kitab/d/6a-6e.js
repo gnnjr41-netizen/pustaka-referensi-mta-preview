@@ -1,0 +1,1 @@
+PRMK.d("jn",{"jnenceritakan":[1,305,103],"jnm":[1,305,104]});

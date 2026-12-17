@@ -1,0 +1,1 @@
+PRMK.d("rf",{"rfiengamalkan":[1,570,180],"rfiereka":[1,570,181]});

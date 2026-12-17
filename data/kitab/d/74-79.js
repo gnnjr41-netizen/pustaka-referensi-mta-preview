@@ -1,0 +1,1 @@
+PRMK.d("ty",{"tyangan":[1,705,87],"tyersebut":[2,705,88]});

@@ -1,0 +1,1 @@
+PRMK.d("es",{"es":[43,231,45],"esa":[309,231,46],"esakan":[11,231,47],"esakanlah":[19,231,48],"esakanya":[1,231,49],"esaknya":[1,231,50],"esan":[2,231,51],"eseorang":[3,231,52],"eskpedisi":[3,231,53],"esok":[186,231,54],"esoknya":[18,231,55],"estafet":[1,231,56],"estela":[2,231,57],"esunguhnya":[2,231,58]});

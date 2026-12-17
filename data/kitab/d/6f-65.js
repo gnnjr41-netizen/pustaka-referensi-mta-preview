@@ -1,0 +1,1 @@
+PRMK.d("oe",{"oeh":[1,512,103],"oelh":[4,512,104],"oemikianlah":[1,512,105],"oengetahuan":[1,512,106]});

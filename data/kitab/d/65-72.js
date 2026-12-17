@@ -1,0 +1,1 @@
+PRMK.d("er",{"era":[2,231,27],"eragama":[1,231,28],"erapa":[3,231,29],"eras":[1,231,30],"erat":[57,231,31],"eratkanlah":[1,231,32],"eratlah":[1,231,33],"eratnya":[1,231,34],"erbuatan":[1,231,35],"ercerita":[1,231,36],"erdapat":[2,231,37],"ereksi":[1,231,38],"erkata":[2,231,39],"eropa":[6,231,40],"ersabda":[1,231,41],"ersaksi":[2,231,42],"erta":[1,231,43],"erzina":[1,231,44]});

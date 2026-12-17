@@ -1,0 +1,1 @@
+PRMK.d("pl",{"plan":[1,547,44],"planet":[5,547,45],"planetnya":[2,547,46],"plasenta":[2,547,47],"plat":[1,547,48],"plesteran":[1,547,49],"plesteranya":[3,547,50],"pleura":[1,547,51],"pliket":[1,547,52],"plin":[1,547,53],"ploret":[1,547,54],"plosok":[1,547,55],"plural":[4,547,56],"pluto":[1,547,57]});

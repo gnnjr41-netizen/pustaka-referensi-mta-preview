@@ -1,0 +1,1 @@
+PRMK.d("ou",{"oumi":[1,517,59],"ouraisy":[3,517,60],"ouraisyang":[1,517,61],"ouran":[5,517,62],"outaibah":[1,517,63],"ouwata":[1,517,64]});

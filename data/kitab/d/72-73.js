@@ -1,0 +1,1 @@
+PRMK.d("rs",{"rsa":[1,572,223],"rsdliyalahuanhu":[1,572,224],"rshalalahualaihiwasalam":[1,572,225],"rsululah":[4,572,226],"rsumpah":[1,572,227]});

@@ -1,0 +1,1 @@
+PRMK.d("pez",{"peziarah":[15,546,87],"pezina":[225,546,88],"pezinah":[4,546,89]});

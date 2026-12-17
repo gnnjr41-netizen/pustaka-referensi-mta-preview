@@ -1,0 +1,1 @@
+PRMK.d("nw",{"nwayat":[3,510,72],"nwayatkan":[1,510,73]});

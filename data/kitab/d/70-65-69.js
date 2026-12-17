@@ -1,0 +1,1 @@
+PRMK.d("pei",{"peimirah":[1,526,86],"peindung":[1,526,87],"peiunjuk":[1,526,88]});

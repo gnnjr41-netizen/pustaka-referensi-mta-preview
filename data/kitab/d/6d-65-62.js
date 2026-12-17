@@ -1,0 +1,1 @@
+PRMK.d("meb",{"mebaca":[3,408,8],"mebalasnya":[1,408,9],"mebenci":[1,408,10],"meberikan":[2,408,11],"meberinya":[1,408,12],"meberitahukan":[3,408,13],"meberitakan":[3,408,14],"mebih":[1,408,15],"mebuatkau":[2,408,16],"mebunuh":[2,408,17]});

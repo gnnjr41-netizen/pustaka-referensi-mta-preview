@@ -1,0 +1,1 @@
+PRMK.d("mea",{"meaceritakan":[1,408,0],"meadeninya":[1,408,1],"meafkan":[1,408,2],"meakhir":[1,408,3],"meakukan":[1,408,4],"mealokasikanya":[1,408,5],"meambacanya":[1,408,6],"meamenuhi":[1,408,7]});

@@ -1,0 +1,1 @@
+PRMK.d("meu",{"meubah":[2,482,41],"meubahnya":[1,482,42],"meujawab":[1,482,43],"meumpahkan":[1,482,44],"meutusi":[2,482,45]});
